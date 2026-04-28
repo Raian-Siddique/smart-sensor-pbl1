@@ -1,0 +1,22 @@
+# iCE40-HX8K Breakout Board Pin Constraints
+
+# 12 MHz system clock
+set_io --warn-no-port hwclk J3
+
+# 8 user LEDs (D1–D8)
+set_io --warn-no-port LED[0] B5
+set_io --warn-no-port LED[1] B4
+set_io --warn-no-port LED[2] A2
+set_io --warn-no-port LED[3] A1
+set_io --warn-no-port LED[4] C5
+set_io --warn-no-port LED[5] C4
+set_io --warn-no-port LED[6] B3
+set_io --warn-no-port LED[7] C3
+
+# GPIO inputs — J2 header (used for Task 1: A, X, B inputs)
+set_io --warn-no-port A  A9
+set_io --warn-no-port X  B9
+set_io --warn-no-port B  A10
+
+# Single LED alias (used in Task 1 output)
+set_io --warn-no-port OUT B5

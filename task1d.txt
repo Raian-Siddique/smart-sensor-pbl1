@@ -1,0 +1,8 @@
+Circuit name: 2-to-1 Multiplexer (MUX)
+
+Use: A multiplexer selects one of two input signals (A or B) and routes it
+to a single output (OUT) based on a select signal (X).
+When X=0, OUT=A. When X=1, OUT=B.
+
+Applications: data routing, bus arbitration, control logic, and building
+larger multiplexers from smaller ones.
